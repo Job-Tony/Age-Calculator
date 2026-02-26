@@ -1,0 +1,31 @@
+.one{
+    height: 250px;
+    width: 310px;
+    background: linear-gradient(to right, #1e1c31, #0b0a13);
+    margin-left: 35%;
+    margin-right: 30%;
+    padding-left: 35px;
+    padding-top: 30px;
+    margin-top: 100px;
+    border-radius: 20px;
+    border-width: 5px;
+    border-color: rgb(14, 16, 20);
+    border-style: double;
+}
+body {
+    background: linear-gradient(to right, #222116, #000000);
+    min-height: 100vh;
+    margin: 0; 
+}
+
+button{
+    width: 100px;
+    border-color: rgb(27, 43, 43);
+    border-radius: 25px;
+}
+#aa{
+    width: 150px;
+    height: 20px;
+    border-color: rgb(62, 98, 98);
+    border-radius: 20px;
+}
